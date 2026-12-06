@@ -47,7 +47,7 @@ if (Platform.isLoaded('tacz')) {
         D: { item: 'create:mechanical_piston' },
         W: { tag: 'minecraft:planks' }
       },
-      result: { id: 'tacz:workbench_c', count: 1 }
+      result: { id: 'tacz:workbench_c', count: 1, components: { 'minecraft:custom_data': '{BlockId:"tacz:attachment_workbench"}' } }
     }).id('kubejs:tacz/workbench/attachment_workbench')
 
     event.custom({
@@ -66,7 +66,7 @@ if (Platform.isLoaded('tacz')) {
         F: { item: 'create:fluid_pipe' },
         W: { tag: 'minecraft:planks' }
       },
-      result: { id: 'tacz:workbench_a', count: 1 }
+      result: { id: 'tacz:workbench_a', count: 1, components: { 'minecraft:custom_data': '{BlockId:"tacz:ammo_workbench"}' } }
     }).id('kubejs:tacz/workbench/ammo_workbench')
 
   })
